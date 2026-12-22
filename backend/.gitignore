@@ -3,3 +3,6 @@ node_modules/
 .env.*
 !.env.example
 dist/
+# Arquivos administrativos
+backend/src/scripts/createAdmin.js
+backend/src/scripts/updateAdmin.js
