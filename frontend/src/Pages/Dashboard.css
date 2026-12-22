@@ -33,20 +33,20 @@
     display: block;
     margin: 0 auto 40px;
     padding: 11px 24px;
-    border: 1px solid #E5E1DA;
+    border: 1px solid #B02A37;
     border-radius: 9px;
-    background-color: #FFFFFF;
-    color: #8B8984;
+    background: #B02A37;
+    color: #FFFFFF;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition: all .2s ease;
 }
 
 .logout-button:hover {
-    background-color: #F8E8E6;
-    color: #B02A37;
-    border-color: #E8C4C1;
+    background: #8F202B;
+    color: #FFFFFF;
+    border-color: #8F202B;
 }
 
 .dashboard-access-buttons {
