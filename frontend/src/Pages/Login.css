@@ -324,14 +324,17 @@
   }
 }
 
-/* Remove o fundo automático do Chrome */
-
+/* Padroniza os campos preenchidos automaticamente pelo Chrome */
 .login-input-wrapper input:-webkit-autofill,
 .login-input-wrapper input:-webkit-autofill:hover,
 .login-input-wrapper input:-webkit-autofill:focus,
 .login-input-wrapper input:-webkit-autofill:active {
-  -webkit-box-shadow: 0 0 0 1000px #faf9f7 inset !important;
-  -webkit-text-fill-color: #292929 !important;
-  caret-color: #292929;
-  transition: background-color 9999s ease-in-out 0s;
+    -webkit-appearance: none;
+    appearance: none;
+    -webkit-box-shadow: 0 0 0 1000px #faf9f7 inset !important;
+    box-shadow: 0 0 0 1000px #faf9f7 inset !important;
+    -webkit-text-fill-color: #292929 !important;
+    caret-color: #292929 !important;
+    border: 1px solid #e5e2dc !important;
+    transition: background-color 99999s ease-in-out 0s;
 }
