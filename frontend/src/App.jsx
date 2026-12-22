@@ -1,0 +1,27 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
+import ProtectedRoute from './Components/ProtectedRoute'
+import Menu from './pages/Menu'
+import Login from './Pages/Login'
+import Dashboard from './Pages/Dashboard'
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Menu />} />
+        <Route path="/admin/login" element={<Login />} />
+        <Route
+  path="/admin"
+  element={
+    <ProtectedRoute>
+      <Dashboard />
+    </ProtectedRoute>
+  }
+/>
+      </Routes>
+    </BrowserRouter>
+  )
+}
+
+export default App
