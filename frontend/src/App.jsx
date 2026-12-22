@@ -4,7 +4,7 @@ import ProtectedRoute from './Components/ProtectedRoute'
 import Menu from './Pages/Menu'
 import Login from './Pages/Login'
 import Dashboard from './Pages/Dashboard'
-
+import './App.css'
 function App() {
   return (
     <BrowserRouter>
