@@ -1,6 +1,6 @@
 
 import { useState, useEffect } from 'react'
-import ProductCard from '../components/ProductCard'
+import ProductCard from "../Components/ProductCard";
 import {
     getProducts,
     getCategories,
