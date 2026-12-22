@@ -8,7 +8,6 @@ const authRoutes = require('./routes/authRoutes')
 const restaurantRoutes = require('./routes/restaurantRoutes')
 
 const app = express()
-const PORT = 3000
 
 app.use(cors())
 app.use(express.json())
