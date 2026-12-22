@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 import ProtectedRoute from './Components/ProtectedRoute'
-import Menu from './pages/Menu'
+import Menu from './Pages/Menu'
 import Login from './Pages/Login'
 import Dashboard from './Pages/Dashboard'
 
